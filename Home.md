@@ -7,7 +7,7 @@ Type 'pip install openpyxl', after it finishes installing type another command '
 
 1-openpyxl: It's a package that allows you to take full control of microsoft excel files by accessing sheets,columns,lines and all the other features.
 
-2-tkinter: This package enables us to run the code via a GUI interface which is user friendly and customizable.
+2-tkinter: This package enables us to run the code via a GUI (an interface) which is user friendly and customizable.
 
 3-pyinstaller: In order to make your code executable by a single file a simple pyinstaller command will do the job.
 
