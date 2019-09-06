@@ -16,6 +16,6 @@ Type 'pip install openpyxl', after it finishes installing type another command '
             'pyinstaller --onefile tk.pyw'
 
 ### The idea of the application is easy, copy your files to the .exe placement or make a shortcut of this executable where the files are located, run it and fill the fields in this order : 
--Give the name of the two files you want to sum.
--Give the xlsx output a name 
+-Give the name of the two files you want to sum.  
+-Give the xlsx output a name .  
 -Click the sum button to run and now you have your summed file ! 💯 
