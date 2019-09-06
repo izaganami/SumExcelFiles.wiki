@@ -1,6 +1,6 @@
 # Hello there
 
-The first step to make this little project is to make sure python 2.7 is well istalled:
+The first step to do in this little project is to make sure python 2.7 is well istalled:
 - Run command prompt window and type : python
 After getting a result message confirming its installation browse to the : C:\Python27\Scripts and run your cmd again 
 Type 'pip install openpyxl', after it finishes installing type another command 'pip install tkinter' and the final command for now will be 'pip install pyinstaller' i will explain below what these packages stand for.
